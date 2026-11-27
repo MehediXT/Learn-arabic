@@ -3,7 +3,7 @@
 const fs = require("fs"), path = require("path");
 const SRC = path.join(__dirname, "..", "src");
 global.window = {};
-for (const f of ["letters","book1","book2","book3","grammar","grammar_book1","grammar_book2","grammar_book3","vocab","hadith"]) require(path.join(SRC, f + ".js"));
+for (const f of ["letters","book1","book2","book3","grammar","grammar_book1","grammar_book2","grammar_book3","vocab","hadith","kidwords","qcore"]) require(path.join(SRC, f + ".js"));
 const W = window;
 const app = fs.readFileSync(path.join(SRC, "app.js"), "utf8");
 
@@ -47,6 +47,9 @@ W.QWORDS.forEach((r, i) => add(r[0], "q-" + Math.floor(i / 150)));
 W.EWORDS.forEach((r, i) => add(r[0], "e-" + Math.floor(i / 150)));
 
 W.HWORDS.forEach((r, i) => add(r[0], "h-" + Math.floor(i / 150)));
+// picture words and the Qur'an core words (verses use a real recitation instead)
+W.KWORDS.forEach((r, i) => add(r[0], "k-" + Math.floor(i / 150)));
+W.QCORE.forEach((r, i) => add(r[0], "qc-" + Math.floor(i / 100)));
 W.HADITHS.forEach(r => add(r[0], "hs"));
 
 process.stdout.write(JSON.stringify([...out].map(([t, g]) => ({ t, g }))));

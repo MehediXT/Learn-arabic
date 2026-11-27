@@ -476,3 +476,15 @@ main{position:relative;z-index:1}
 main{overflow-x:clip}
 .lhead{overflow:hidden}
 .lhead > .ar{max-width:100%;white-space:normal}
+.qvfoot{justify-content:space-between;gap:8px}
+.qverse p.ar.speaking{background:color-mix(in srgb,var(--sun) 22%,transparent);border-radius:10px}
+
+/* about page */
+.about h2{font-size:1.8rem}
+.prose .about-list{list-style:none;padding:0;display:grid;gap:10px}
+.about-list li{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;align-items:start;background:var(--sunk);border-radius:14px;padding:10px 14px}
+.about-list li span{font-size:1.6rem;grid-row:span 2;line-height:1.2}
+.sharebox{display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:var(--sunk);border-radius:14px;padding:10px 14px}
+.sharebox code{font-weight:800;color:var(--b2);user-select:all;overflow-wrap:anywhere;min-width:0;max-width:100%}
+.dua{font-size:2.2rem;text-align:center;color:var(--b1);margin-top:8px}
+.credits summary{font-size:1rem}

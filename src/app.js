@@ -66,6 +66,7 @@ const ICON = {
   grammar:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h11a3 3 0 0 1 3 3v13H7a3 3 0 0 1-3-3z"/><path d="M4 17a3 3 0 0 1 3-3h11"/></svg>',
   quran:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c-2-1.5-5-2-8-1.5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5v-13c-3-.5-6 0-8 1.5z"/><path d="M12 6v13"/><path d="M7 9.5h2M15 9.5h2"/></svg>',
   words:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h6a3 3 0 0 1 3 3v11a2 2 0 0 0-2-2H4z"/><path d="M20 5h-4a3 3 0 0 0-3 3v11a2 2 0 0 1 2-2h5z"/></svg>',
+  about:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6"/><circle cx="12" cy="7.6" r=".6" fill="currentColor"/></svg>',
   parents:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="7" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M2.5 20c.5-4 3-6 5.5-6s5 2 5.5 6M14 20c.3-2.8 1.6-4.6 3-4.6s2.8 1.8 3.3 4.6"/></svg>'
 };
 const playBtn = (text, label="Listen") => `<button class="play" data-say="${esc(text)}" aria-label="${label}">${ICON.play}</button>`;
@@ -135,7 +136,10 @@ const Speech = {
     if(!("speechSynthesis" in window)){ this.checked=true; return; }
     const pick = () => {
       const vs = speechSynthesis.getVoices();
-      this.voice = vs.find(v=>/^ar[-_]SA/i.test(v.lang)) || vs.find(v=>/^ar/i.test(v.lang)) || null;
+      const ar = vs.filter(v=>/^ar/i.test(v.lang));
+      const male = /hamed|naayf|maged|tarik|shakir|hamdan|fahed|taim|bassel|moaz|omar|saleh|laith|rami|jamal|ismael|hedi|abdullah|\bali\b|male/i;
+      this.voice = ar.find(v=>male.test(v.name) && /SA/i.test(v.lang)) || ar.find(v=>male.test(v.name) && !/female/i.test(v.name))
+        || ar.find(v=>/^ar[-_]SA/i.test(v.lang)) || ar[0] || null;
       if(vs.length) this.checked=true;
       const n=$("#voiceNote"); if(n) n.outerHTML = voiceNote();
     };
@@ -167,7 +171,21 @@ const Speech = {
     const my = ++this.qid;
     for(const t of list){ if(my!==this.qid) return; await this.speak(t); await new Promise(r=>setTimeout(r,250)); }
   },
-  stop(){ this.qid++; AUD.stop(); if(window.speechSynthesis) speechSynthesis.cancel(); }
+  stop(){ this.qid++; AUD.stop(); if(window.speechSynthesis) speechSynthesis.cancel(); Ayah.stop(); }
+};
+// Qur'an verses are played from a real recitation (Mishary Alafasy, everyayah.com), never a computer voice
+const Ayah = {
+  a:null, el:null,
+  url: vk => { const [s,v] = vk.split(":"); return `https://everyayah.com/data/Alafasy_64kbps/${String(s).padStart(3,"0")}${String(v).padStart(3,"0")}.mp3`; },
+  stop(){ if(this.a){ this.a.pause(); this.a = null; } if(this.el){ this.el.classList.remove("speaking"); this.el = null; } },
+  play(vk, el){
+    Speech.qid++; AUD.stop(); if(window.speechSynthesis) speechSynthesis.cancel(); this.stop();
+    const a = this.a = new Audio(this.url(vk)); this.el = el;
+    if(el) el.classList.add("speaking");
+    const done = () => { if(this.a === a) this.stop(); };
+    a.onended = done; a.onerror = () => { done(); toast("Could not load the recitation. Check your internet connection."); };
+    a.play().catch(() => { done(); toast("Could not play the recitation."); });
+  }
 };
 function voiceNote(){
   const rec = AUD.count();
@@ -228,7 +246,7 @@ function boxAdd(list){
 const dueCards = () => Object.keys(S.srs).filter(k => lookupWord(k) && S.srs[k].due <= today());
 
 /* ---------- shell ---------- */
-const NAV = [["home","Learn","learn"],["quran","Qur’an","quran"],["review","Review","review"],["games","Games","games"],["verbs","Verbs","verbs"],["words","Words","words"],["grammar","Grammar","grammar"],["parents","Parents","parents"]];
+const NAV = [["home","Learn","learn"],["quran","Qur’an","quran"],["review","Review","review"],["games","Games","games"],["verbs","Verbs","verbs"],["words","Words","words"],["grammar","Grammar","grammar"],["about","About","about"]];
 function shell(){
   document.getElementById("app").innerHTML = `
   <header class="top"><div class="wrap">
@@ -251,6 +269,7 @@ function route(){
   else if(h.startsWith("game-")){ key="game"; arg=h.slice(5); }
   else if(h.startsWith("gram-")){ key="gram"; arg=h.slice(5); }
   else if(h.startsWith("qset-")){ key="qset"; arg=h.slice(5); }
+  if(key==="parents") key="about";
   const fn = VIEWS[key] || VIEWS.home;
   Speech.stop();
   if(heroStop){ try{ heroStop(); }catch(e){} heroStop=null; }
@@ -1162,7 +1181,8 @@ VIEWS.qset = (m, arg) => {
         <button class="wsay" data-say="${esc(w.ar)}"><span class="ar">${esc(w.ar)}</span></button>
         <div class="qmean"><b>${esc(w.en)}</b>${S.set.bn&&w.bn?`<span class="bn">${esc(w.bn)}</span>`:""}
         <small class="muted">${KIND[w.kind]||""}${w.root?` · root <bdi class="ar">${esc(w.root)}</bdi>`:""} · ${w.n.toLocaleString()}× in the Qur’an</small></div></div>
-      <blockquote class="qverse"><p class="ar say" data-say="${esc(w.verse)}">${verseHTML(w)}</p><p>${esc(w.tr)}</p><cite>${esc(surahRef(w.vk))}</cite></blockquote>
+      <blockquote class="qverse"><p class="ar say" data-ayah="${w.vk}" title="Tap to hear the recitation">${verseHTML(w)}</p><p>${esc(w.tr)}</p>
+        <div class="row qvfoot"><cite>${esc(surahRef(w.vk))}</cite><button class="btn small ghost" data-ayah="${w.vk}">${ICON.play} Listen (Mishary Alafasy)</button></div></blockquote>
     </article>`).join("")}</div>
     <div class="row">${k?`<a class="btn ghost" href="#qset-${k}">← Set ${k}</a>`:""}${k+1<QSETS?`<a class="btn warm" href="#qset-${k+2}">Set ${k+2} →</a>`:""}</div>
   </div>`;
@@ -1299,29 +1319,36 @@ function vocabQuiz(pool, n){
   });
 }
 
-/* ---------- PARENTS ---------- */
-VIEWS.parents = (m) => {
+/* ---------- ABOUT US ---------- */
+VIEWS.about = (m) => {
   m.innerHTML = `<div class="view">
-    <div class="section-head"><h1>For parents and teachers</h1><span class="ar">لِلْوَالِدَيْنِ وَالْمُعَلِّمِينَ</span></div>
-    <div class="tile card prose">
-      <h2>How this course teaches</h2>
-      <p>It follows the order of the Madinah books (<i>Durus al-Lughah al-‘Arabiyyah</i> by Dr. V. Abdur Rahim). Each step teaches one small idea and repeats words from earlier steps.</p>
-      <ol>
-        <li><b>Hear first.</b> Every Arabic word can be tapped and heard. Children copy sounds before they learn rules.</li>
-        <li><b>Say it out loud.</b> After each word, ask your child to repeat it. Speaking fixes the word in memory.</li>
-        <li><b>Picture, not translation.</b> Words come with pictures, so the child links قِطٌّ to a cat, not to the English word.</li>
-        <li><b>One rule at a time.</b> Grammar is told in child-friendly words (boy-words and girl-words, endings are like clothes), with the real grammar names alongside for later.</li>
-        <li><b>Practice is a game.</b> Wrong answers are a chance to try again, and stars reward finishing.</li>
-        <li><b>Review every day.</b> The Review box shows each word again just before it would be forgotten: after 1, 2, 4, 7, 15 and 30 days.</li>
-      </ol>
-      <h3>A good daily routine (10 to 15 minutes)</h3>
-      <ul><li>2 minutes: Review box</li><li>8 minutes: one lesson step (words, rule or practice)</li><li>3 minutes: one game</li></ul>
-      <p>Young children (5 to 7): stay on <a href="#letters">Letters</a>, <a href="#vowels">Vowels</a> and <a href="#reading">Reading</a> until they read short words easily, then go slowly through Book 1. Older children can do a Book 1 step every day or two.</p>
-      <h3>Where the content comes from</h3>
-      <ul class="sources"><li>Madinah Arabic Books 1–3 and their keys and workbooks</li><li>LQ Toronto handouts for Madina Books 1, 2 and 3</li><li>Madina Grammar Notes 1 and 2, ARIC class notes (AbdurRahman.org)</li><li>Sharh Madeenah (Husayn Aal ‘Ali)</li><li>Vocabulary of Madinah Arabic 1–2–3 (Bangla), Madina Books Glossary</li><li>Qur’an verses are quoted with their surah and verse numbers</li>
-      <li>Word bank, Qur’an words: Quranic Arabic Corpus (corpus.quran.com) for word roots and dictionary forms, with English and Bangla word-by-word meanings from Quran.com</li>
-      <li>Word bank, everyday words: Wiktionary (via kaikki.org), ranked with the FrequencyWords Arabic list and checked by hand</li>
-      <li>Word bank, hadith words: counted in Sahih al-Bukhari, Sahih Muslim, Riyad as-Salihin and al-Nawawi’s Forty</li></ul>
+    <section class="lhead k-b2"><div class="ar say" data-say="مَنْ نَحْنُ">مَنْ نَحْنُ</div><h1>About us</h1>
+      <p class="goal">Why this website exists, and who made it.</p></section>
+    <div class="tile card prose about">
+      <h2>Assalamu alaikum, I’m Mehedi 👋</h2>
+      <p>I made <b>Madinah Arabic Path</b> because learning Arabic should not feel hard or boring. Many of us want to understand the Qur’an, but big grammar books and long word lists make people give up.</p>
+      <p>So I built an <b>easier way to learn Arabic</b>: small steps, pictures, sounds, games and stars, the way a child learns. It follows the famous Madinah books (<i>Durus al-Lughah al-‘Arabiyyah</i> by Dr. V. Abdur Rahim), so every step leads to real understanding.</p>
+      <h3>What makes it easy</h3>
+      <ul class="about-list">
+        <li><span>👂</span><b>Hear it first.</b> Tap any Arabic word to hear it, then say it out loud.</li>
+        <li><span>🖼️</span><b>See it.</b> Words come with pictures, so you remember the meaning, not just a translation.</li>
+        <li><span>🪜</span><b>One small step at a time.</b> Each lesson teaches one idea and repeats what you learned before.</li>
+        <li><span>🎮</span><b>Play to practise.</b> Quizzes, games and stars make practice fun.</li>
+        <li><span>🔁</span><b>Never forget.</b> The Review box brings each word back just before you would forget it.</li>
+        <li><span>📖</span><b>Learn the Qur’an’s words.</b> The 700 most common words cover 85% of the words you read in the Qur’an.</li>
+      </ul>
+      <h3>Free for everyone</h3>
+      <p>This website is free, with no sign-up. Share it with your family and friends, so that more people can learn the language of the Qur’an, in sha Allah.</p>
+      <p class="sharebox"><span>Share this link:</span> <code id="siteLink">https://mehedixt.github.io/Learn-arabic/</code> <button class="btn small" id="copyLink">Copy link</button></p>
+      <p>Found a mistake, or have an idea? Tell me on <a href="https://github.com/MehediXT/Learn-arabic/issues" target="_blank" rel="noopener">GitHub</a>.</p>
+      <p class="dua ar say" data-say="رَبِّ زِدْنِي عِلْمًا">رَبِّ زِدْنِي عِلْمًا</p>
+      <p class="muted" style="text-align:center">“My Lord, increase me in knowledge.” (Ta-Ha 20:114)</p>
+      <details class="g credits"><summary><span>Thanks and sources</span></summary><div class="gtable">
+      <ul class="sources"><li>Madinah Arabic Books 1–3 and their keys and workbooks</li><li>LQ Toronto handouts for Madina Books 1, 2 and 3</li><li>Madina Grammar Notes 1 and 2, ARIC class notes (AbdurRahman.org)</li><li>Sharh Madeenah (Husayn Aal ‘Ali)</li><li>Vocabulary of Madinah Arabic 1–2–3, Madina Books Glossary</li>
+      <li>Qur’an words: Quranic Arabic Corpus (corpus.quran.com), meanings from Quran.com word by word, verse translations: Sahih International</li>
+      <li>Everyday words: Wiktionary (via kaikki.org), ranked with the FrequencyWords Arabic list and checked by hand</li>
+      <li>Hadith words: counted in Sahih al-Bukhari, Sahih Muslim, Riyad as-Salihin and al-Nawawi’s Forty</li>
+      <li>Audio: words and sentences recorded with the male neural voice “Hamed” (Microsoft, ar-SA); Qur’an verses play the recitation of Sheikh Mishary Alafasy (everyayah.com)</li></ul></div></details>
     </div>
     <div class="tile card set">
       <h2>Settings</h2>
@@ -1334,6 +1361,9 @@ VIEWS.parents = (m) => {
       <div class="row" id="resetRow"><button class="btn ghost small" id="reset">Reset all progress</button></div>
     </div>
   </div>`;
+  const cp = $("#copyLink",m);
+  if(cp) cp.onclick = () => { const t = $("#siteLink",m).textContent;
+    (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(()=>toast("Link copied. Paste it to share!"), ()=>{ const r=document.createRange(); r.selectNodeContents($("#siteLink",m)); const sel=getSelection(); sel.removeAllRanges(); sel.addRange(r); toast("Press Ctrl+C to copy the link."); }); };
   $("#rate",m).oninput = e => { S.set.rate=+e.target.value; save("set"); $("#rateV",m).textContent = S.set.rate<0.75?"slow":S.set.rate<0.95?"normal":"fast"; };
   $("#bn",m).onchange = e => { S.set.bn=e.target.checked; save("set"); };
   $("#snd",m).onchange = e => { S.set.sound=e.target.checked; save("set"); };
@@ -1346,6 +1376,8 @@ VIEWS.parents = (m) => {
 
 /* ---------- global events ---------- */
 document.addEventListener("click", e => {
+  const ay = e.target.closest("[data-ayah]");
+  if(ay){ const blk = ay.closest(".qverse"); Ayah.play(ay.dataset.ayah, blk ? blk.querySelector("p.ar") : ay); return; }
   const s = e.target.closest("[data-say]");
   if(s){ const tgt = s.classList.contains("say") ? s : (s.querySelector(".ar")||s); Speech.say(s.dataset.say, tgt); }
 });
