@@ -1,0 +1,1038 @@
+0|person|ব্যক্তি
+1|knowing better|অধিক জ্ঞাত
+2|correct, true|সঠিক
+3|good|ভালো
+4|better, best|উত্তম
+5|event|ঘটনা
+6|wonderful|চমৎকার
+7|truth, reality|সত্য, বাস্তবতা
+8|state, condition|অবস্থা
+10|divine|ঐশী
+11|problem|সমস্যা
+12|to believe|বিশ্বাস করা
+13|going|যাওয়া
+14|idea|ধারণা
+15|stopping|থামা
+16|mere, only|নিছক
+17|police|পুলিশ
+19|type, kind|প্রকার
+20|second (of time)|সেকেন্ড
+21|alone, only|একা
+22|president, chief|প্রধান, রাষ্ট্রপতি
+23|moment|মুহূর্ত
+24|end|শেষ
+25|special|বিশেষ
+26|please|অনুগ্রহ করে
+27|to try|চেষ্টা করা
+28|especially|বিশেষত
+29|chance|সুযোগ
+30|of life, daily|জীবনের
+31|getting, obtaining|অর্জন
+32|case, condition|অবস্থা
+33|number|সংখ্যা
+35|days|দিনগুলো
+36|dollar|ডলার
+37|happy|সুখী
+38|companions|সঙ্গীরা|رِفَاق
+39|family|পরিবার
+41|strange|অদ্ভুত
+42|hanger|হ্যাঙ্গার
+43|help|সাহায্য
+44|possible|সম্ভব
+45|doctor|ডাক্তার
+46|real|আসল
+47|shape, form|আকৃতি
+48|sure|নিশ্চিত
+49|translation|অনুবাদ
+50|sight, looking|দৃষ্টি
+51|story|গল্প
+52|vision, seeing|দর্শন
+53|clear|স্পষ্ট
+54|issue, case|বিষয়, মামলা
+55|game, toy|খেলা, খেলনা
+57|launch, release|উৎক্ষেপণ, মুক্তি
+58|kind, type|জাতি, প্রকার
+59|weather, air|আবহাওয়া
+61|return|প্রত্যাবর্তন
+62|crime|অপরাধ
+63|coming, next|আগত
+65|knowledge|জ্ঞান
+66|party|অনুষ্ঠান
+67|to bring|আনা
+69|very dark|ঘোর অন্ধকার
+70|a look|এক নজর
+72|operation, process|প্রক্রিয়া
+73|topic, subject|বিষয়
+74|information|তথ্য
+75|to contact, to call|যোগাযোগ করা
+76|staying, survival|টিকে থাকা
+77|existence|অস্তিত্ব
+78|beginning|শুরু
+79|area, region|এলাকা
+80|important|গুরুত্বপূর্ণ
+81|miss, young lady|কুমারী, মিস
+82|high, lofty|উচ্চ
+83|absence, lack|অনুপস্থিতি
+84|group, collection|দল, সংগ্রহ
+85|feeling|অনুভূতি
+86|birth, birthday|জন্ম
+87|speed|গতি
+88|film|চলচ্চিত্র
+89|foolish|বোকা
+90|suitable|উপযুক্ত
+91|period of time|সময়কাল
+92|nonsense|বাজে কথা
+93|task, mission|দায়িত্ব
+94|system|ব্যবস্থা
+95|request, order|অনুরোধ
+96|escape (لَا بُدَّ = must)|উপায় (অবশ্যই)
+98|plan|পরিকল্পনা
+99|impossible|অসম্ভব
+100|to get to know|পরিচিত হওয়া
+101|about to (عَلَى وَشْكِ)|প্রায় (কিছু করার মুখে)
+102|despite|সত্ত্বেও
+103|leader|নেতা
+104|range, extent|পরিসর
+105|marriage|বিবাহ
+106|trip, journey|ভ্রমণ
+107|many|অনেক
+108|line|রেখা
+109|to tell, to inform|জানানো
+110|contact, call|যোগাযোগ
+111|exciting|উত্তেজনাপূর্ণ
+112|centre|কেন্দ্র
+113|woman|নারী
+114|towards; grammar|দিকে; ব্যাকরণ
+115|thinking|চিন্তা
+116|against, opposite|বিপরীত
+117|loyal|বিশ্বস্ত
+118|site, location|স্থান
+119|entering|প্রবেশ
+120|to release, to launch|ছেড়ে দেওয়া
+122|customer, client|গ্রাহক
+123|law|আইন
+124|box|বাক্স
+125|evening|সন্ধ্যা
+126|danger|বিপদ
+127|stupid|বোকা
+128|search, research|গবেষণা, খোঁজ
+129|arrival|পৌঁছানো
+130|proof, guide|প্রমাণ, নির্দেশিকা
+132|hope|আশা
+133|ring, circle; episode|আংটি, বৃত্ত; পর্ব
+134|complete|সম্পূর্ণ
+135|attempt|চেষ্টা
+136|programme|অনুষ্ঠানসূচি
+137|personality, character|ব্যক্তিত্ব
+138|works, business|কাজকর্ম, ব্যবসা
+139|limit|সীমা
+140|leadership; driving|নেতৃত্ব; গাড়ি চালনা
+141|history, date|ইতিহাস, তারিখ
+142|restriction|বাধা
+144|enough|যথেষ্ট
+146|piece|টুকরা
+147|job|চাকরি
+148|pain|ব্যথা
+149|celebration|উৎসব
+150|music|সঙ্গীত
+151|awake|জাগ্রত
+152|scoundrel|দুষ্ট লোক
+154|present, existing|বিদ্যমান
+156|dot, point|বিন্দু
+157|goal, target|লক্ষ্য
+158|money, cash|টাকা
+159|funny|মজার
+160|possible, likely|সম্ভাব্য
+161|change|পরিবর্তন
+162|cucumber; choice|শসা; পছন্দ
+163|time, era|সময়, যুগ
+164|reflection, thinking|চিন্তাভাবনা
+165|control|নিয়ন্ত্রণ
+168|role, turn|ভূমিকা, পালা
+169|light|আলো
+170|middle|মধ্যভাগ
+171|army|সেনাবাহিনী
+172|madness|পাগলামি
+173|smell|গন্ধ
+176|agreement, approval|সম্মতি
+178|a few|কয়েকটি
+179|ready|প্রস্তুত
+180|truck|ট্রাক
+181|building|ভবন
+182|right (in the right)|সঠিক (পক্ষে)
+184|control|নিয়ন্ত্রণ
+185|future|ভবিষ্যৎ
+186|service, favour|সেবা
+187|waiting|অপেক্ষা
+188|deal|চুক্তি
+189|repeating, returning|পুনরায় করা
+190|understood; concept|বোধগম্য; ধারণা
+191|pressure|চাপ
+192|question, matter|প্রশ্ন, বিষয়
+193|waters|পানি সমূহ
+194|policeman|পুলিশ সদস্য
+195|practical|ব্যবহারিক
+196|excellent|চমৎকার
+197|habit, custom|অভ্যাস
+198|regarding, towards|সম্পর্কে
+199|to lose|হারানো
+201|worry|দুশ্চিন্তা
+202|investigation; achieving|তদন্ত; বাস্তবায়ন
+203|meaning|অর্থ
+205|position; parking place|অবস্থান; পার্কিং
+207|even (number)|জোড় (সংখ্যা)
+208|treatment, cure|চিকিৎসা
+210|rule, base|নিয়ম, ভিত্তি
+211|officer|কর্মকর্তা
+212|train|ট্রেন|قِطَار
+213|ready|প্রস্তুত
+214|card|কার্ড
+215|council; sitting place|পরিষদ; বৈঠকখানা
+216|protection|সুরক্ষা
+217|theatre, stage|মঞ্চ
+219|living, life|জীবনযাপন
+220|unit; loneliness|একক; একাকীত্ব
+222|watching, monitoring|পর্যবেক্ষণ
+223|last|শেষ
+224|silly|হাস্যকর
+225|dealing with|আচরণ, লেনদেন
+226|team, band|দল
+229|movement; vowel mark|নড়াচড়া; হরকত
+230|natural|প্রাকৃতিক
+231|queen|রানী
+232|finding, creating|সৃষ্টি, খুঁজে বের করা
+233|address; title|ঠিকানা; শিরোনাম
+234|song|গান
+235|station|স্টেশন
+236|seriousness (جِدًّا = very)|গুরুত্ব (জিদ্দান = খুব)
+238|escape|পলায়ন
+239|mess, chaos|বিশৃঙ্খলা
+240|level|স্তর
+241|main|প্রধান
+242|accident|দুর্ঘটনা
+244|island|দ্বীপ
+246|shop, store|দোকান
+247|rest, remainder|বাকি অংশ
+248|season|মৌসুম
+250|field, area|ক্ষেত্র
+251|middle|মাঝখান
+252|table|টেবিল
+253|to understand|বুঝতে পারা
+254|monster, wild beast|দানব, বন্য পশু
+256|contract; decade|চুক্তি; দশক
+257|report|প্রতিবেদন
+258|lunch|দুপুরের খাবার
+259|wedding|বিয়ের অনুষ্ঠান
+260|to need|প্রয়োজন হওয়া
+261|to close|বন্ধ করা
+262|video|ভিডিও
+263|hero|নায়ক, বীর
+264|use|ব্যবহার
+265|battle|যুদ্ধ
+267|photography, filming|ছবি তোলা
+268|phone call|ফোন কল
+269|suddenly|হঠাৎ
+270|amazing|বিস্ময়কর
+271|government|সরকার
+272|match (game)|খেলা, ম্যাচ
+273|benefit|উপকারিতা
+275|board, painting|বোর্ড, চিত্র
+276|camera|ক্যামেরা
+277|sign, signal|সংকেত
+279|safety|নিরাপত্তা
+280|late|দেরি
+281|behaviour|আচরণ
+283|boat|নৌকা
+284|breathing|শ্বাস নেওয়া
+285|difference|পার্থক্য
+286|forest|বন
+289|sweets|মিষ্টি
+290|state, province|প্রদেশ
+291|interview|সাক্ষাৎকার
+292|stage, phase|পর্যায়
+293|defence|প্রতিরক্ষা
+294|universe; being|মহাবিশ্ব; হওয়া
+295|transport, moving|পরিবহন
+296|watching|দেখা
+297|how, method|পদ্ধতি
+298|television|টেলিভিশন
+299|local|স্থানীয়
+300|tour|সফর
+301|rest, comfort|বিশ্রাম, আরাম
+302|tape, ribbon|ফিতা
+304|flat, apartment|ফ্ল্যাট
+306|holiday|ছুটি
+307|traffic, passing|যান চলাচল
+308|camel driver|উটচালক
+309|period, duration|মেয়াদ
+310|simple|সরল
+311|confident|আত্মবিশ্বাসী
+312|post, mail|ডাক
+313|thanks|কৃতজ্ঞতা
+314|departure|প্রস্থান
+316|serious|গুরুতর
+317|occasion|উপলক্ষ
+318|buying|কেনা
+320|mark, sign|চিহ্ন
+321|incident|ঘটনা
+322|official, responsible|দায়িত্বশীল
+323|navy|নৌবাহিনী
+325|air (travel), by air|আকাশপথ
+326|trust|আস্থা|ثِقَة
+328|vertical|খাড়া
+329|eggs|ডিম
+330|roof, surface|ছাদ
+331|silence|নীরবতা
+332|back, rear|পিছনের
+335|project|প্রকল্প
+336|present (here)|উপস্থিত
+337|authority, power|কর্তৃত্ব
+338|result|ফলাফল
+339|to use|ব্যবহার করা
+340|writing|লেখা
+341|training|প্রশিক্ষণ
+342|data|তথ্য-উপাত্ত
+343|confirmation|নিশ্চিতকরণ
+344|check-up, examination|পরীক্ষা
+345|favourite|প্রিয়
+346|to stop (something)|থামানো
+347|source|উৎস
+348|fish|মাছ
+350|honour|সম্মান
+351|safety|নিরাপত্তা
+352|departure|চলে যাওয়া
+353|nightly|রাত্রিকালীন
+354|reading|পড়া
+355|setting, defining|নির্ধারণ
+356|sitting|বসা
+357|space|মহাকাশ
+358|net, network|জাল, নেটওয়ার্ক
+359|beginning|শুরু
+360|carrier, holder|বাহক
+363|coffee beans|কফির বীজ
+364|distance|দূরত্ব
+365|heat, temperature|তাপ
+367|dangerous, serious|বিপজ্জনক
+368|to discover|আবিষ্কার করা
+369|animal|প্রাণী
+370|presence (polite: you, sir)|উপস্থিতি (জনাব)
+371|to continue|চালিয়ে যাওয়া
+372|surprise|চমক
+373|current|বর্তমান
+374|elephant|হাতি
+375|the public|সাধারণ মানুষ
+376|agency|সংস্থা
+377|ideal|আদর্শ
+378|American|আমেরিকান
+379|management|ব্যবস্থাপনা
+380|lucky|ভাগ্যবান
+381|front|সামনের
+382|gate|ফটক
+383|size|আকার
+385|member; organ|সদস্য; অঙ্গ
+386|happiness|সুখ
+387|more able|অধিক সক্ষম
+388|file|ফাইল
+389|nature|প্রকৃতি
+390|south|দক্ষিণ
+391|calm, quiet|শান্তি, নীরবতা
+392|regarding (بِخُصُوصِ)|সম্পর্কে
+393|meeting|সভা
+395|judgement; fate|বিচার; তাকদীর
+396|first to do, racer|অগ্রগামী
+398|eternity|অনন্তকাল
+399|summer|গ্রীষ্ম
+400|busy|ব্যস্ত
+401|checking|যাচাই
+402|recording, registration|নিবন্ধন
+403|answer|উত্তর
+405|angry|রাগান্বিত
+406|guard|প্রহরী
+407|enjoyment|আনন্দ
+408|success|সাফল্য
+409|rescue, help|উদ্ধার, সাহায্য
+410|test|পরীক্ষা
+411|effect, influence|প্রভাব
+412|agreeing|সম্মত
+413|personal|ব্যক্তিগত
+414|mind|বুদ্ধি, মন
+415|beach|সমুদ্রতীর
+416|uniform, costume|পোশাক
+418|freedom|স্বাধীনতা
+420|importance|গুরুত্ব
+421|opposite|বিপরীত
+423|to plan|পরিকল্পনা করা
+424|amount (of money)|পরিমাণ
+425|attendance|উপস্থিতি
+426|enjoyable, fun|উপভোগ্য
+427|ring|আংটি
+428|support|সমর্থন
+429|prince|রাজপুত্র
+430|driver|চালক
+432|huge|বিশাল
+433|young goat|ছাগলছানা
+434|daddy|বাবা
+435|insurance; securing|বীমা; নিশ্চিতকরণ
+436|aim, goal|উদ্দেশ্য
+437|getting rid of|মুক্তি
+438|bank|ব্যাংক
+439|normal|সাধারণ
+440|deputy|প্রতিনিধি
+442|flight, flying|উড্ডয়ন
+443|terrible|ভয়ানক
+444|presenting|উপস্থাপন
+445|to move away|দূরে সরে যাওয়া
+446|people|লোকজন
+447|crab|কাঁকড়া
+448|humanity|মানবজাতি
+449|soldier|সৈনিক
+450|scene|দৃশ্য
+452|cart, carriage|গাড়ি, ঠেলাগাড়ি
+453|courage|সাহস
+454|interruption|বাধা
+455|adjustment|সংশোধন
+456|cake|কেক
+457|society|সমাজ
+458|subject; material|বিষয়; উপাদান
+459|record, register|নথি
+460|operating, running|চালু করা
+461|nearness|নিকটতা
+462|conversation|কথোপকথন
+463|side, direction|দিক
+464|dirt|ময়লা
+465|practice|অনুশীলন
+466|secret|গোপন
+467|chickens|মুরগি
+469|cleaning|পরিষ্কার করা
+470|identity|পরিচয়
+471|amazing|আশ্চর্যজনক
+472|most (of)|অধিকাংশ
+473|simplicity|সরলতা
+474|meal|খাবার
+475|hall|হলরুম
+476|leaf; sheet of paper|পাতা; কাগজ
+477|phrase, expression|বাক্যাংশ
+478|to agree|একমত হওয়া
+479|prize|পুরস্কার
+480|Friday|জুমাবার
+481|difficulty|কষ্ট, অসুবিধা
+482|to make sure|নিশ্চিত হওয়া
+483|emergency|জরুরি অবস্থা
+484|destination|গন্তব্য
+485|people, nation|জনগণ
+486|shoe|জুতা|حِذَاء
+488|ability|সামর্থ্য
+489|pizza|পিৎজা
+490|left (side)|বাম
+491|coach, trainer|প্রশিক্ষক|مُدَرِّب
+492|ghost|ভূত
+493|sending|পাঠানো
+495|wound|ক্ষত
+497|by phone|টেলিফোনে
+498|bridge|সেতু
+499|choice|পছন্দ
+500|trick|কৌশল, ধোঁকা
+501|handsome|সুদর্শন
+502|within, among|মধ্যে
+503|daughter|কন্যা
+504|justice|ন্যায়বিচার
+506|injured|আহত
+507|inner|ভিতরের
+509|farther|অধিক দূরে
+511|nationality|জাতীয়তা
+512|necessary|প্রয়োজনীয়
+513|rubbish|আবর্জনা
+514|side, aspect|দিক
+516|princess|রাজকুমারী
+517|symbol|প্রতীক
+518|right, correct|সঠিক
+519|crew, team|দল
+521|surgery|অস্ত্রোপচার
+522|generation|প্রজন্ম
+523|group, community|দল, জামাআত
+524|to require|প্রয়োজন হওয়া
+525|corner, angle|কোণ
+526|easier|অধিক সহজ
+527|mummy|মা
+528|traces, ruins|নিদর্শন, ধ্বংসাবশেষ
+529|square, yard|চত্বর
+530|farm|খামার
+531|fond of, admirer|অনুরাগী
+532|evil|দুষ্ট
+533|procedure|পদক্ষেপ
+534|care|যত্ন
+535|companion|সঙ্গী
+536|spacious|প্রশস্ত
+537|cupboard|আলমারি
+538|to move|স্থানান্তরিত হওয়া
+539|session|বৈঠক
+540|series|ধারাবাহিক
+541|lost|হারানো
+542|to wake up|জেগে ওঠা
+543|to decide|সিদ্ধান্ত নেওয়া
+544|study|অধ্যয়ন|دِرَاسَة
+545|organisation|সংগঠন
+546|path, track|পথ
+547|east|পূর্ব
+550|basin, sink|বেসিন
+551|drink|পানীয়
+552|readiness|প্রস্তুতি
+553|ease|সহজতা
+554|scary|ভীতিকর
+555|trial|বিচার
+556|progress|অগ্রগতি
+557|warning, alarm|সতর্কতা
+559|state, country|রাষ্ট্র
+560|time (in time)|সময়
+561|change, transformation|রূপান্তর
+562|threat|হুমকি
+563|mayor|মেয়র
+564|wall|দেয়াল
+565|legal|আইনি
+566|engine|ইঞ্জিন
+567|example|উদাহরণ
+568|internet|ইন্টারনেট
+569|committee|কমিটি
+570|laboratory|পরীক্ষাগার
+571|milk|দুধ
+572|to imagine|কল্পনা করা
+573|shock|আঘাত, ধাক্কা
+574|fare, fee|ভাড়া
+575|logical|যৌক্তিক
+576|to agree|একমত হওয়া
+577|to get married|বিয়ে করা
+578|theory|তত্ত্ব
+579|refusal|প্রত্যাখ্যান
+580|acid|অম্ল
+581|wanted, required|কাঙ্ক্ষিত
+583|upper|উপরের
+584|special, distinctive|বিশেষ
+585|drawing|অঙ্কন
+586|to cross|পার হওয়া
+587|visit|সাক্ষাৎ
+588|official|সরকারি
+589|channel|চ্যানেল
+590|cup, glass|কাপ, গ্লাস
+591|calf|বাছুর
+592|disgusting|ঘৃণ্য
+593|agreement|চুক্তি
+594|art|শিল্প
+596|west|পশ্চিম
+597|lake|হ্রদ
+598|mental|মানসিক
+599|tower|টাওয়ার
+600|reasonable|যুক্তিসঙ্গত
+601|loss|ক্ষতি
+602|landmark|নিদর্শন
+603|unique|অনন্য
+604|direction|দিক
+605|failure|ব্যর্থতা|فَشَل
+607|box, can|বাক্স, কৌটা
+608|quantity|পরিমাণ
+609|more beautiful|অধিক সুন্দর
+610|royal|রাজকীয়
+612|harm|ক্ষতি
+613|top, summit|চূড়া
+614|fifth|পঞ্চম
+615|laughter|হাসি
+616|permission|অনুমতি
+617|note, remark|মন্তব্য
+618|computer|কম্পিউটার
+619|honey|মধু
+620|avenue|সড়ক
+621|basis|ভিত্তি
+622|table, timetable|তালিকা, সময়সূচি
+623|assistant|সহকারী
+624|map|মানচিত্র
+625|hat|টুপি
+626|electricity|বিদ্যুৎ
+627|corridor|বারান্দা, করিডোর
+629|league; periodic|লীগ; পর্যায়ক্রমিক
+630|shadda (doubling mark)|তাশদীদ
+631|brain|মস্তিষ্ক
+632|medicine (science)|চিকিৎসাবিজ্ঞান
+633|link, connection|সম্পর্ক
+634|to care about|গুরুত্ব দেওয়া
+636|memory|স্মৃতিশক্তি
+637|farewell|বিদায়
+638|responsibility|দায়িত্ব
+639|soft|নরম
+640|residents|বাসিন্দারা|سُكَّان
+641|factory|কারখানা
+642|empty|খালি
+643|basket|ঝুড়ি
+644|interested|আগ্রহী
+645|course, cycle|কোর্স, চক্র
+646|computer|কম্পিউটার
+647|allowed|অনুমোদিত
+649|health|স্বাস্থ্য
+650|hole|গর্ত
+651|radio|রেডিও
+652|specific|নির্দিষ্ট
+653|background|পটভূমি
+654|lawful (in Islam)|শরীয়তসম্মত
+656|listening|শোনা
+657|notebook, memo|নোট
+658|booking|বুকিং
+659|technology|প্রযুক্তি
+660|competition|প্রতিযোগিতা
+661|to notice|লক্ষ্য করা
+662|singing|গান গাওয়া
+664|politics, policy|রাজনীতি, নীতি
+665|stupidity|বোকামি
+666|able to, -able|সক্ষম
+667|ratio, percentage|অনুপাত
+668|hospital|হাসপাতাল
+669|pioneer|অগ্রদূত
+670|explanation, tafsir|ব্যাখ্যা, তাফসীর
+671|concentration|মনোযোগ
+672|a lie|মিথ্যা
+673|loss|হারানো
+674|to live|বেঁচে থাকা
+675|sad, regrettable|দুঃখজনক
+677|delicious|সুস্বাদু
+678|professor, teacher|অধ্যাপক, শিক্ষক
+679|finance|অর্থ বিভাগ
+680|holiday, leave|ছুটি
+681|interest, care|আগ্রহ
+682|blame|দোষারোপ
+684|lower|নিচের
+686|food, nutrition|খাদ্য
+687|performance|সম্পাদন
+688|coward|ভীরু
+689|dress|ফ্রক
+691|virus|ভাইরাস
+692|bell|ঘণ্টা
+693|monkey|বানর
+694|advice|উপদেশ
+695|important|গুরুত্বপূর্ণ
+696|jumping|লাফানো
+697|necessary|আবশ্যক
+698|era; afternoon|যুগ; বিকেল
+699|lemon|লেবু
+700|later, following|পরবর্তী
+702|ownership|মালিকানা
+703|castle|দুর্গ
+704|risk|ঝুঁকি
+705|noble, honourable|সম্ভ্রান্ত
+706|usual|অভ্যস্ত, সাধারণ
+707|shame|লজ্জা
+708|genius|প্রতিভাবান
+709|ministry|মন্ত্রণালয়
+710|vehicle|যানবাহন
+711|hot|গরম
+712|suit|স্যুট
+713|to disappear|অদৃশ্য হওয়া
+715|zero|শূন্য|صِفْر
+716|floor|মেঝে
+717|range, scope|পরিধি
+719|sport|খেলাধুলা
+721|more important|অধিক গুরুত্বপূর্ণ
+722|institution|প্রতিষ্ঠান
+723|to mean|বোঝানো
+724|purpose; item|উদ্দেশ্য; জিনিস
+725|unknown; passive|অজানা; কর্মবাচ্য
+726|silence|নীরবতা
+727|button|বোতাম
+728|national|জাতীয়
+729|deep|গভীর
+730|expression|অভিব্যক্তি
+731|interference|হস্তক্ষেপ
+732|resistance|প্রতিরোধ
+733|eraser|রাবার
+734|calm|শান্ত
+735|experience|অভিজ্ঞতা
+736|early|তাড়াতাড়ি
+737|comet|ধূমকেতু
+738|annoying|বিরক্তিকর
+739|physical|শারীরিক
+740|sound, audio|শব্দ সংক্রান্ত
+741|final|চূড়ান্ত
+742|storeroom|গুদাম
+744|introduction|ভূমিকা
+745|parcel|পার্সেল
+746|China|চীন|الصِّين
+747|bear|ভালুক
+748|capital city|রাজধানী
+749|jacket|জ্যাকেট
+750|signature|স্বাক্ষর
+751|financial|আর্থিক
+752|play, drama|নাটক
+753|miracle|অলৌকিক ঘটনা
+754|wrong, mistaken|ভুল
+756|direct, live|সরাসরি
+757|behaviour|আচরণ
+758|inspector|পরিদর্শক
+759|drawer|ড্রয়ার|دُرْج
+761|explosion|বিস্ফোরণ
+762|intelligence|বুদ্ধিমত্তা
+763|crybaby|ছিঁচকাঁদুনে
+764|farthest, maximum|সর্বোচ্চ
+766|awareness|সচেতনতা
+767|reasons|কারণসমূহ
+768|captain|অধিনায়ক
+769|family|পরিবার
+770|completeness, exactly|পূর্ণতা, ঠিক
+771|style, method|পদ্ধতি
+772|campaign|প্রচারাভিযান
+773|desert|মরুভূমি
+774|certain, sure|নিশ্চিত
+775|riding|আরোহণ
+776|participation|অংশগ্রহণ
+777|newspaper|সংবাদপত্র
+778|homeland|মাতৃভূমি
+779|fool|বোকা
+780|fair, just|ন্যায়পরায়ণ
+781|creature|সৃষ্টি
+782|championship; heroism|চ্যাম্পিয়নশিপ; বীরত্ব
+783|funeral|জানাযা
+784|proof|প্রমাণ
+785|shark; small coin|হাঙর; পয়সা
+786|dose, sip|মাত্রা, চুমুক
+787|education|শিক্ষা
+788|scientific|বৈজ্ঞানিক
+789|end, finishing|সমাপ্তি
+790|average|গড়
+791|permit, statement|অনুমতিপত্র, বিবৃতি
+792|competition|প্রতিযোগিতা
+793|ice|বরফ
+794|disaster|দুর্যোগ
+795|cheese|পনির
+796|poison|বিষ|سُمّ
+797|doll|পুতুল
+798|winter|শীতকাল
+799|care, attention|যত্ন
+800|actor|অভিনেতা
+801|belt|বেল্ট
+803|television|টেলিভিশন
+804|feeling|অনুভূতি
+805|fighting against|প্রতিরোধ
+806|dragon|ড্রাগন
+807|wish|আকাঙ্ক্ষা
+808|edge|কিনারা
+809|screen|পর্দা
+810|baby|শিশু
+811|French language|ফরাসি ভাষা
+813|tiger|বাঘ
+814|disc; tablet|চাকতি; ট্যাবলেট
+815|search, inspection|তল্লাশি
+816|bank|ব্যাংক
+817|conference|সম্মেলন
+818|appearance|আবির্ভাব
+819|sorry|দুঃখিত
+820|barrier, objection|বাধা
+821|trouble|বিপদ
+822|warning|সতর্কবার্তা
+823|turn, shift|পালা
+824|acting|অভিনয়
+825|bringing|আনয়ন
+826|continuation|ধারাবাহিকতা
+827|rescue, survival|পরিত্রাণ
+828|soup|স্যুপ
+829|fridge, cooler|ফ্রিজ
+830|ambulance, first aid|অ্যাম্বুলেন্স, প্রাথমিক চিকিৎসা
+831|means, ways|মাধ্যম
+832|filth|নোংরামি
+835|bait|টোপ
+836|medical|চিকিৎসা সংক্রান্ত
+838|poetic|কাব্যিক
+839|foreign affairs|পররাষ্ট্র
+840|world, global|বৈশ্বিক
+841|emergency|জরুরি
+842|spring (season)|বসন্তকাল
+844|sofa|সোফা
+845|audience, public|শ্রোতা, জনগণ
+846|cheque|চেক
+847|Tuesday|মঙ্গলবার|الثُّلَاثَاء
+848|keeping, preserving|সংরক্ষণ
+849|sad|দুঃখিত
+850|fool|নির্বোধ
+851|full|পূর্ণ
+852|to keep|রেখে দেওয়া
+854|free time; empty space|অবসর; ফাঁকা জায়গা
+855|star|তারকা
+856|wood|কাঠ
+857|treatment|চিকিৎসা
+858|journalism, press|সাংবাদিকতা
+859|camp|শিবির
+860|room|কক্ষ
+862|breakfast|সকালের নাস্তা
+863|equipment|সরঞ্জাম
+864|possibility|সম্ভাবনা
+865|bleeding|রক্তক্ষরণ
+866|hatred|ঘৃণা
+868|failure (person)|ব্যর্থ ব্যক্তি
+869|Chinese|চীনা
+870|messing about, nonsense|অনর্থক কাজ
+871|to get ready|প্রস্তুত হওয়া
+872|acceptance|গ্রহণ
+873|field|মাঠ, ক্ষেত
+875|injury|আঘাত
+876|famous|বিখ্যাত
+878|addition|সংযোজন
+879|spot, stain|দাগ
+880|licence|লাইসেন্স
+882|trap|ফাঁদ
+883|hole|ছিদ্র
+884|to watch over|পর্যবেক্ষণ করা
+885|hall, lounge|হলঘর
+886|solutions|সমাধানসমূহ
+887|kingdom|রাজ্য
+888|mirror|আয়না
+890|frankness, honesty|স্পষ্টবাদিতা
+893|lacking, without|বিহীন
+894|talent|প্রতিভা
+895|spreading, publishing|প্রচার, প্রকাশ
+896|appearance, look|চেহারা
+897|trick|কৌশল
+898|healthy|স্বাস্থ্যকর
+900|acceptable|গ্রহণযোগ্য
+901|extraordinary thing|অলৌকিক ব্যাপার
+902|outer, external|বাইরের
+903|imagination|কল্পনা
+904|a mistake|ভুল
+905|comment|মন্তব্য
+906|tunnel|সুড়ঙ্গ|نَفَق
+907|pattern, style|ধরণ
+908|design|নকশা
+909|blade; code|ধারালো পাত; সংকেত
+910|hut|কুঁড়েঘর
+911|fall|পতন
+912|headquarters|সদর দপ্তর
+913|adviser|উপদেষ্টা
+914|product|পণ্য
+915|sample|নমুনা|عَيِّنَة
+916|Thursday|বৃহস্পতিবার
+917|current, present|বর্তমান
+918|beloved, dear|প্রিয়
+919|clinic|ক্লিনিক
+921|tiring|ক্লান্তিকর
+922|model|মডেল, নমুনা
+923|wealth|সম্পদ
+925|quarrel|ঝগড়া
+926|complicated|জটিল
+927|original|আসল
+928|pilot|পাইলট
+929|camp|শিবির
+930|crossing|অতিক্রম
+931|tool|যন্ত্র
+932|electronic|ইলেকট্রনিক
+933|seashell|ঝিনুক
+934|coast|উপকূল
+935|captain (of a ship)|জাহাজের ক্যাপ্টেন
+936|cardamom|এলাচ
+937|post, position|পদ
+938|square, field|ময়দান
+939|rest, break|বিরতি
+940|crisis|সংকট
+941|sharpness|তীক্ষ্ণতা
+942|discussion|আলোচনা
+943|list; uncovering|তালিকা; উদঘাটন
+944|journalist|সাংবাদিক
+945|majesty|মহিমা
+946|English language|ইংরেজি ভাষা
+947|washing, laundry|ধোয়া, কাপড় ধোয়া
+948|iftar, breaking the fast|ইফতার
+949|eastern|পূর্বাঞ্চলীয়
+950|pretending|ভান করা
+951|useful|উপকারী
+952|chase|ধাওয়া
+953|voting|ভোট দেওয়া
+954|port|বন্দর
+955|fatha (vowel mark)|যবর
+956|mask|মুখোশ
+957|instructions|নির্দেশাবলী
+958|guidance, directing|নির্দেশনা
+959|employee|কর্মচারী
+960|broadcast|সম্প্রচার
+961|curtain|পর্দা
+962|guess|অনুমান
+963|forgetting|ভুলে যাওয়া
+967|related to|সম্পর্কিত
+968|ship, boat|জাহাজ
+969|legend|কিংবদন্তি
+970|respected|সম্মানিত
+971|description|বর্ণনা
+972|temple, place of worship|উপাসনালয়
+973|mysterious|রহস্যময়
+975|joke|কৌতুক
+976|to face|মোকাবিলা করা
+977|trivial|তুচ্ছ
+979|staying, residence|অবস্থান
+980|planner|পরিকল্পনাকারী
+982|giant|দৈত্যাকার
+983|comfortable|আরামদায়ক
+984|French|ফরাসি
+985|local|স্থানীয়
+986|forbidden|নিষিদ্ধ
+987|confession|স্বীকারোক্তি
+988|activity, energy|কর্মতৎপরতা
+989|insult|অপমান
+991|mathematics|গণিত
+992|AD, Gregorian|খ্রিস্টাব্দ
+994|professional|পেশাদার
+995|wild; by land|বন্য; স্থলপথে
+996|extra|অতিরিক্ত
+998|western|পশ্চিমা
+999|more complete|অধিক পূর্ণ
+1000|puzzle, riddle|ধাঁধা
+1001|style, model|ধরন
+1002|extraordinary|অসাধারণ
+1003|knight, horseman|অশ্বারোহী
+1004|going beyond|অতিক্রম
+1005|noon|দুপুর
+1006|Russian language|রুশ ভাষা
+1007|gravity|মাধ্যাকর্ষণ
+1009|nightmare|দুঃস্বপ্ন
+1010|Russian|রুশ
+1011|expectation|প্রত্যাশা
+1012|tracking|অনুসরণ
+1013|opposite, facing|মুখোমুখি
+1015|daily|দৈনিক
+1017|piano|পিয়ানো
+1018|revolution|বিপ্লব
+1019|discovery|আবিষ্কার
+1020|sector|খাত
+1022|grandmother|দাদী, নানী
+1023|grass|ঘাস
+1025|gulf, bay|উপসাগর
+1026|brave|সাহসী
+1029|sensitivity, allergy|সংবেদনশীলতা, অ্যালার্জি
+1030|cage|খাঁচা
+1032|rabbit|খরগোশ
+1033|friendship|বন্ধুত্ব
+1034|novel, story|উপন্যাস
+1035|technology|প্রযুক্তি
+1036|copying|অনুলিপি
+1037|cover|মলাট
+1038|café|ক্যাফে
+1039|complete|সম্পূর্ণ
+1040|clarity|স্পষ্টতা
+1041|March|মার্চ|مَارِس
+1042|mobile phone; carried|মোবাইল ফোন; বহনকৃত
+1044|metre|মিটার
+1045|tray|ট্রে
+1046|seventh|সপ্তম
+1047|digging|খনন
+1048|terrible|ভয়ংকর
+1049|precise; flour|সূক্ষ্ম; আটা
+1050|cinema|সিনেমা হল
+1051|fava beans|শিম
+1052|pavement, platform|ফুটপাত, প্ল্যাটফর্ম
+1053|bull|ষাঁড়
+1054|nervous|উত্তেজিত, স্নায়বিক
+1056|sixty|ষাট
+1057|company (being with)|সঙ্গ
+1058|delivery|সরবরাহ
+1059|mouse|ইঁদুর
+1060|layer; class|স্তর; শ্রেণি
+1062|list|তালিকা
+1064|bill, invoice|বিল
+1065|nickname, title|উপাধি
+1067|coat|কোট
+1068|to set, to fix|নির্ধারণ করা
+1069|sentence|বাক্য
+1070|preparation|প্রস্তুতি
+1071|infection|সংক্রমণ
+1073|tremendous|বিশাল, ভয়াবহ
+1075|orbit|কক্ষপথ
+1077|industrial|শিল্প সংক্রান্ত
+1078|punishment|শাস্তি
+1080|planning|পরিকল্পনা
+1081|platform, stage|মঞ্চ
+1082|northern|উত্তরের
+1083|depth|গভীরতা
+1085|joker|রসিক
+1087|exercise, practice|অনুশীলন
+1088|basic|মৌলিক
+1090|slice; SIM card|ফালি; সিম কার্ড
+1091|boring|বিরক্তিকর
+1092|temporary|অস্থায়ী
+1093|carrots|গাজর
+1095|going up|ওঠা
+1096|proper, fitting|উপযুক্ত
+1097|noise|শোরগোল
+1098|lion|সিংহ
+1099|work, job|কাজ
+1100|harmony, match|সামঞ্জস্য
+1101|intention|উদ্দেশ্য
+1102|military; soldier|সামরিক; সৈনিক
+1104|document|দলিল
+1105|beige|বেইজ রং
+1106|burning|পোড়ানো
+1107|sanctuary (al-Haram)|হারাম শরীফ
+1108|dust|ধুলা
+1109|running|দৌড়
+1110|attic|চিলেকোঠা
+1111|enthusiastic|উৎসাহী
+1112|jaw|চোয়াল
+1113|wave|ঢেউ
+1114|festival|উৎসব
+1115|headmistress, manager|প্রধান শিক্ষিকা, ব্যবস্থাপক
+1116|development|উন্নয়ন
+1117|mentality|মানসিকতা
+1118|headache|মাথাব্যথা
+1119|absolute|পরম
+1121|stuck|আটকে থাকা
+1122|rent|ভাড়া
+1125|warrior|যোদ্ধা
+1126|wire, thread|তার
+1127|ugly|কুৎসিত
+1128|endurance|সহনশীলতা
+1129|patriotism|দেশপ্রেম
+1130|bees|মৌমাছি
+1131|bride, bridegroom|বর, কনে
+1132|text|পাঠ্য
+1133|sandwich|স্যান্ডউইচ
+1135|moral, meaning|তাৎপর্য
+1136|Germans|জার্মানরা
+1137|arriving|আগত
+1138|profession|পেশা
+1139|coma|অচেতন অবস্থা
+1140|reputation|সুনাম
+1141|musical|সাঙ্গীতিক
+1142|being, creature|সত্তা, প্রাণী
+1143|sauce|সস
+1144|profit|লাভ
+1145|environment|পরিবেশ
+1146|medium, average|মাঝারি, গড়
+1147|political|রাজনৈতিক
+1148|commercial|বাণিজ্যিক
+1149|risks|ঝুঁকিসমূহ
+1150|cooking|রান্না
+1151|returning; income|প্রত্যাবর্তনকারী; আয়
+1152|statue|মূর্তি
+1153|stress, tension|উত্তেজনা
+1154|sharp|ধারালো
+1155|athlete; sporty|খেলোয়াড়; খেলাধুলা সংক্রান্ত
+1156|moving, transfer|স্থানান্তর
+1158|factory, laboratory|কারখানা, গবেষণাগার
+1160|crowd|ভিড়
+1162|smarter|অধিক বুদ্ধিমান
+1163|tennis|টেনিস
+1165|fiery|আগুনের
+1166|hiding|লুকানো
+1167|height, rise|উচ্চতা
+1169|potato|আলু
+1170|to take (time)|সময় লাগা
+1171|magic, magical|জাদুকরী
+1172|payment, batch|কিস্তি, দল
+1174|share; class period|অংশ; ক্লাস
+1177|cheater|প্রতারক
+1178|to come (of a time)|সময় হওয়া
+1179|to suppose|ধরে নেওয়া
+1182|sweet potato|মিষ্টি আলু
+1183|actress|অভিনেত্রী
+1184|oil|তেল
+1185|foolishness|নির্বুদ্ধিতা
+1186|building|দালান
+1188|servant|সেবক
+1190|governor; keeper|গভর্নর; রক্ষক
+1191|amusement park|বিনোদন পার্ক
+1192|fifty|পঞ্চাশ
+1193|arrow; share|তীর; শেয়ার
+1194|biscuit|বিস্কুট
+1195|waste|বর্জ্য
+1196|artist|শিল্পী
+1197|removal|অপসারণ
+1198|noble|মহৎ
