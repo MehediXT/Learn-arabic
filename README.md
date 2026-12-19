@@ -4,7 +4,8 @@ Learn Arabic step by step from the Madinah books: letters, vowels, Books 1 to 3,
 
 ## Live Site
 
-https://mehedixt.github.io/Learn-arabic/
+- **Vercel:** https://learn-arabic-coral.vercel.app
+- **GitHub Pages:** https://mehedixt.github.io/Learn-arabic/
 
 ## Repository
 

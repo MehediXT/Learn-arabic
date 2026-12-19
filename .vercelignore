@@ -1,0 +1,7 @@
+src/
+dist/
+tools/
+build.py
+README.md
+.git/
+.gitignore
